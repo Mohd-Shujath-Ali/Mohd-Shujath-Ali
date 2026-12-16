@@ -21,27 +21,9 @@
 
 I'm a Computer Science and Engineering undergraduate at **Lovely Professional University**, specializing in **Artificial Intelligence and Machine Learning**.
 
-I enjoy working across the AI development cycle—from preparing data and experimenting with models to building APIs and integrating intelligent features into usable applications. For now my projects focus on LLMs, computer vision, real-time systems and cloud-backed applications.
+I enjoy working across the AI development cycle from preparing data and experimenting with models to building APIs and integrating intelligent features into usable applications. For now my projects focus on LLMs, computer vision, real-time systems and cloud-backed applications.
 
-  My longer term direction is **MLOps**: building machine learning systems that are not only accurate, but also reproducible, deployable, and reliable.
-
-## Featured Projects
-
-### 1. [Campus Parking Occupancy Prediction & Intelligent Parking Assistant](https://github.com/Mohd-Shujath-Ali/Campus-Parking-Occupancy-Prediction-Intelligent-Parking-Assistant)
-A campus-focused project centered on parking occupancy prediction and intelligent parking assistance.
-
-### 2. [Sherpa](https://github.com/Mohd-Shujath-Ali/Sherpa)
-Explore the project repository and its implementation.
-
-### 3. [Sudarshan Chakra](https://github.com/Mohd-Shujath-Ali/SIH-2026)
-An exploratory AI concept focused on criminal-network analysis. This is an independent project concept, not an official Smart India Hackathon selection or result.
-
-## Research
-
-**First-author research publication · Springer Nature · MRCN 2025**  
-*Smart Parking and Reservations System for Aerial Vehicles*  
-[Read the publication](https://doi.org/10.1007/978-3-032-31097-2_36)
-
+My longer term direction is **MLOps**: building machine learning systems that are not only accurate, but also reproducible, deployable, and reliable.
 
 ## Technical Toolkit
 
@@ -79,6 +61,13 @@ An exploratory AI concept focused on criminal-network analysis. This is an indep
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+
+## Research
+
+**First-author research publication · Springer Nature · MRCN 2025**  
+*Smart Parking and Reservations System for Aerial Vehicles*  
+[Read the publication](https://doi.org/10.1007/978-3-032-31097-2_36)
 
 ## Current Learning Focus
 
