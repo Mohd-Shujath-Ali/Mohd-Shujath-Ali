@@ -1,22 +1,36 @@
 name: GitHub Metrics
 
 on:
+  # Run daily at 05:47 AM IST
   schedule:
     - cron: "17 0 * * *"
+
+  # Generate automatically when workflow is updated on main
+  push:
+    branches:
+      - main
+
+  # Allow manual execution
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: github-metrics
+  cancel-in-progress: true
+
 jobs:
   metrics:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     steps:
       - name: Generate GitHub Metrics
         uses: lowlighter/metrics@latest
 
         with:
+          # GitHub authentication
           token: ${{ secrets.METRICS_TOKEN }}
           user: Mohd-Shujath-Ali
           filename: metrics.svg
@@ -25,38 +39,36 @@ jobs:
           # Profile information
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Kolkata
+          config_display: large
 
-          config_order: >-
-            base.header,
-            base.activity,
-            base.community,
-            base.repositories,
-            isocalendar,
-            languages,
-            base.metadata
+          # Display order
+          config_order: base.header, base.activity, base.community, base.repositories, isocalendar, languages, base.metadata
 
-          # Contribution calendar
+          # Isometric contribution calendar
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
           # Programming languages
           plugin_languages: yes
-          plugin_languages_indepth: yes
           plugin_languages_limit: 8
-          plugin_languages_categories: programming
           plugin_languages_sections: most-used
-          plugin_languages_details: lines, percentage
+          plugin_languages_details: percentage
 
-          # Exclude data/configuration file noise
-          plugin_languages_ignored: >-
-            csv, json, yaml, xml, markdown, text, svg
+          # Exclude dataset and configuration files
+          plugin_languages_ignored: csv, json, yaml, xml, markdown, text, svg
 
-          # Correct commit authorship matching
+          # Commit authorship
           commits_authoring: Mohammed Shujath Ali, Mohd-Shujath-Ali
 
-          # Disable problematic sections
+          # Disable problematic plugins
           plugin_habits: no
           plugin_achievements: no
 
-          # Automatically update repository
+          # Generate and commit updated SVG
           output_action: commit
+
+          # Retry occasional rendering/output failures
+          retries: 2
+          retries_delay: 60
+          retries_output_action: 3
+          retries_delay_output_action: 60
