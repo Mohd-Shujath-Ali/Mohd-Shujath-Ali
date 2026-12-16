@@ -1,87 +1,99 @@
-
-<h1 align="center">Mohammed Shujath Ali</h1>
-
-<p align="center">
-  <b>Computer Science & Engineering | AI & Machine Learning</b>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mohd-Shujath-Ali&label=PROFILE%20VIEWS&color=blueviolet&style=flat-square" />
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohammed-shujath-ali">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" />
-  </a>
-  <a href="mailto:mohammedshujathali1131@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://orcid.org/0009-0001-3956-0174">
-    <img src="https://img.shields.io/badge/ORCID-Researcher-A6CE39?style=flat-square&logo=orcid&logoColor=white" />
-  </a>
-</p>
+<div align="center">
+  <h1>Mohammed Shujath Ali</h1>
+  <p><strong>Computer Science Undergraduate · Applied AI/ML · Backend &amp; ML Systems</strong></p>
+  <p>Building practical software systems that bring machine learning into real-world applications.</p>
+  <p>
+    <a href="https://www.linkedin.com/in/mohammed-shujath-ali">
+      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" />
+    </a>
+    <a href="mailto:mohammedshujathali1131@gmail.com">
+      <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://orcid.org/0009-0001-3956-0174">
+      <img src="https://img.shields.io/badge/ORCID-Researcher-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" />
+    </a>
+  </p>
+</div>
 
 ---
 
-### About Me
+## About
 
-I'm a Computer Science undergraduate at Lovely Professional University, specializing in AI & Machine Learning.
+I'm a Computer Science and Engineering undergraduate at **Lovely Professional University**, specializing in **Artificial Intelligence and Machine Learning**.
 
-Interested in building practical software systems, exploring applied AI, and understanding how intelligent applications work end to end.
+I enjoy working across the AI development cycle—from preparing data and experimenting with models to building APIs and integrating intelligent features into usable applications. For now my projects focus on LLMs, computer vision, real-time systems and cloud-backed applications.
 
-Currently exploring **LLMs, model quantization, fine-tuning, and AI-assisted software engineering.**
+  My longer term direction is **MLOps**: building machine learning systems that are not only accurate, but also reproducible, deployable, and reliable.
 
-### Tech Stack
+## Featured Projects
 
-**Languages**
+### 1. [Campus Parking Occupancy Prediction & Intelligent Parking Assistant](https://github.com/Mohd-Shujath-Ali/Campus-Parking-Occupancy-Prediction-Intelligent-Parking-Assistant)
+A campus-focused project centered on parking occupancy prediction and intelligent parking assistance.
+
+### 2. [Sherpa](https://github.com/Mohd-Shujath-Ali/Sherpa)
+Explore the project repository and its implementation.
+
+### 3. [Sudarshan Chakra](https://github.com/Mohd-Shujath-Ali/SIH-2026)
+An exploratory AI concept focused on criminal-network analysis. This is an independent project concept, not an official Smart India Hackathon selection or result.
+
+## Research
+
+**First-author research publication · Springer Nature · MRCN 2025**  
+*Smart Parking and Reservations System for Aerial Vehicles*  
+[Read the publication](https://doi.org/10.1007/978-3-032-31097-2_36)
+
+
+## Technical Toolkit
+
+**Programming Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-**Backend & Databases**
+**Machine Learning, Data & Computer Vision**
 
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-**AI / ML**
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
+**LLMs & Parameter-Efficient Fine-Tuning**
+
+![LLMs](https://img.shields.io/badge/LLMs-Large%20Language%20Models-412991?style=flat-square)
+![LoRA](https://img.shields.io/badge/LoRA-Parameter--Efficient%20Fine--Tuning-7B61FF?style=flat-square)
+![QLoRA](https://img.shields.io/badge/QLoRA-Quantized%20Fine--Tuning-6A5ACD?style=flat-square)
+![Hugging Face Transformers](https://img.shields.io/badge/Hugging%20Face-Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![PEFT](https://img.shields.io/badge/PEFT-Fine--Tuning%20Methods-4B8BBE?style=flat-square)
+
+**Backend, Databases & Cloud**
+
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+## Current Learning Focus
+
+- LLM fine-tuning with LoRA and QLoRA, model quantization, and practical evaluation.
+- ML deployment concepts, model serving, and reproducible workflows.
+- Building dependable APIs and backend services for AI-powered applications.
+
+<details>
+  <summary><strong>GitHub metrics</strong></summary>
+  <br />
+  <p align="center">
+    <img src="./metrics.svg" width="100%" alt="GitHub contribution and activity metrics" />
+  </p>
+</details>
+
 ---
 
-### Selected Work
-
-- [Smart Parking System](https://github.com/Mohd-Shujath-Ali/Smart-Parking-System-for-Ground-and-Aerial-Vehicles)
-- [Smart Classroom Occupancy System](https://github.com/Mohd-Shujath-Ali/smart-classroom)
-- [Sudarshan Chakra — SIH 2026](https://github.com/Mohd-Shujath-Ali/SIH-2026)
-
-### Research
-
-**Smart Parking and Reservations System for Aerial Vehicles**
-
-First Author · Springer Nature · MRCN-2025
-
-[View Publication](https://doi.org/10.1007/978-3-032-31097-2_36)
-
----
-
-### GitHub Metrics
-
-<p align="center">
-  <img src="./metrics.svg" width="100%" alt="GitHub Metrics Dashboard" />
-</p>
-
----
-
-<p align="center">
-  <i>Always learning. Always building.</i>
-</p>
+<p align="center"><em>Building thoughtfully. Learning continuously.</em></p>
